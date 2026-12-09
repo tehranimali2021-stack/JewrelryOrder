@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>نقشه راه Full Jewelry ERP</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800&display=swap">
+<style>
+:root{--ac:#8f1a0e;--gold:#c9a15c;--gl:#f3e6c9;--bg:#eceff1;--ink:#1b2a3a;--mut:#64748b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.9 Vazirmatn,Tahoma,sans-serif}
+header{background:linear-gradient(135deg,#6f1007,#a31f10);color:#fff;padding:22px;text-align:center;border-bottom:4px solid var(--gold)}
+header h1{margin:0;color:var(--gl);font-size:26px}header p{margin:4px 0 0;color:#e9cf9f}
+.bar{position:sticky;top:0;z-index:9;background:#fff;border-bottom:1px solid #d5dbe0;padding:8px;display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+button{background:var(--ac);color:#fff;border:0;border-radius:6px;padding:7px 14px;font:inherit;font-weight:600;cursor:pointer}button.s{background:#fff;color:var(--ac);border:1px solid var(--ac)}
+main{max-width:1050px;margin:auto;padding:14px}section{background:#fff;border-radius:12px;border-top:5px solid var(--gold);padding:16px;margin:14px 0}
+h2{color:var(--ac);margin:0 0 8px}[contenteditable]{outline:none;border-radius:4px}[contenteditable]:hover,[contenteditable]:focus{background:#fff7e0}
+/* road */
+.road{position:relative;margin:24px 0;padding:10px 0}
+.road:before{content:"";position:absolute;top:0;bottom:0;right:50%;width:14px;margin-right:-7px;background:repeating-linear-gradient(#444 0 22px,#444 22px 30px);border-radius:7px;box-shadow:0 0 0 3px #666}
+.road:after{content:"";position:absolute;top:0;bottom:0;right:50%;width:3px;margin-right:-1.5px;background:repeating-linear-gradient(#fff 0 12px,transparent 12px 24px)}
+.st{position:relative;width:46%;margin:0 0 26px;background:linear-gradient(180deg,#fff,#fbf5e8);border:1px solid var(--gl);border-top:5px solid var(--ac);border-radius:12px;padding:12px;box-shadow:0 2px 8px #0002}
+.st:nth-child(odd){margin-right:0}.st:nth-child(even){margin-right:54%}
+.st .pin{position:absolute;top:14px;width:40px;height:40px;border-radius:50%;background:var(--gold);color:#fff;font-size:22px;line-height:40px;text-align:center;border:3px solid #fff;box-shadow:0 0 0 2px var(--ac)}
+.st:nth-child(odd) .pin{left:-12%;margin-left:-20px}.st:nth-child(even) .pin{right:calc(100% + 4%);margin-right:-20px}
+.st:nth-child(odd) .pin{left:auto;right:-9.5%}.st:nth-child(even) .pin{right:auto;left:-9.5%}
+.st h3{margin:0;color:var(--ac)}.st .tm{display:inline-block;background:var(--ac);color:#fff;border-radius:20px;padding:0 10px;font-size:12px}
+.st ul{margin:6px 0 0;padding-right:18px}.goal{text-align:center;font-size:20px;font-weight:800;color:var(--ac)}
+@media(max-width:700px){.road:before,.road:after{right:20px}.st,.st:nth-child(even){width:calc(100% - 50px);margin-right:50px}.st .pin{right:-48px!important;left:auto!important}}
+table{width:100%;border-collapse:collapse}th,td{border:1px solid #d5dbe0;padding:5px 7px;text-align:center;font-size:13px}th{background:#f1f4f6}
+td input{width:100%;border:0;background:#fffaf0;text-align:center;font:inherit;padding:3px}
+.gantt td.g{padding:0;width:26px}.gantt .on{background:var(--ac)}.gantt .w{background:#2a6fb0}.gantt .a{background:#2e8b57}.gantt .i{background:#7b4fa3}.gantt .f{background:var(--gold)}
+.kp{display:flex;flex-wrap:wrap;gap:10px}.kp div{flex:1;min-width:150px;background:var(--gl);border-radius:10px;padding:10px;text-align:center}.kp b{display:block;font-size:20px;color:var(--ac)}
+.bars div{display:flex;align-items:center;gap:8px;margin:4px 0}.bars span.l{width:150px}.bars i{display:block;height:18px;background:var(--ac);border-radius:4px}
+footer{text-align:center;color:var(--mut);padding:10px;font-size:12px}
+.note{font-size:12px;color:var(--mut)}
+#rep{display:none}
+@media print{body{background:#fff}.bar,header,main,footer{display:none!important}#rep{display:block!important}.pg{page-break-after:always}}
+#rep{max-width:900px;margin:auto;padding:20px}#rep h1,#rep h2{color:var(--ac)}
+</style></head><body>
+<header><h1 contenteditable>نقشه راه توسعه Full Jewelry ERP</h1><p contenteditable>از نسخه ویندوز تا اندروید و iOS و ERP کامل صنعت طلا و جواهر</p></header>
+<div class="bar"><button onclick="calc()">🔄 محاسبه مجدد</button><button onclick="save()">💾 ذخیره</button><button class="s" onclick="rst()">↩ بازنشانی</button><button onclick="rep()">📑 تولید گزارش سرمایه‌گذار</button><button class="s" onclick="exp()">⬇ خروجی HTML</button></div>
+<main id="M">
+<section><h2>خلاصه اجرایی</h2><p contenteditable id="sum">Full Jewelry ERP یک سامانه یکپارچه برای طلافروشان و کارگاه‌های جواهرسازی است: سفارش محصول سفارشی، تحلیل مالی، حسابداری، انبار طلا/سنگ/جواهر، فاکتور، تولید، ویترین، باشگاه مشتریان، پروژه و انبارگردانی RFID. نمونه اولیه (V02) وب‌محور آماده است. هدف: ابتدا نسخه ویندوز (نسخه صفر، حداقل ۷۰٪ قابلیت‌های اصلی)، سپس اندروید، بعد iOS و در پایان ERP کامل صنعت طلا.</p>
+<div class="kp" id="kp"></div></section>
+<section><h2>🛣 جاده مسیر محصول</h2><div class="road" id="road"></div><div class="goal" contenteditable>🏁 ERP کامل صنعت طلا و جواهر</div></section>
+<section><h2>📅 زمان‌بندی (ماه)</h2><div style="overflow:auto"><table class="gantt" id="gt"></table></div><p class="note">طول و شروع هر فاز را در جدول بودجه ویرایش کنید؛ نمودار خودکار به‌روز می‌شود.</p></section>
+<section><h2>💰 تیم، زمان و بودجه (قابل ویرایش)</h2>
+<label>هزینه ماهانه هر نفر (میلیون تومان): <input id="rate" type="number" value="60" style="width:90px"></label>
+<table id="bt"></table><p class="note">هزینه فاز = ماه × نفر × هزینه ماهانه + هزینه ثابت. ورودی‌ها را تغییر دهید و «محاسبه مجدد» بزنید.</p>
+<div class="bars" id="bars"></div></section>
+<section><h2>✅ دامنه نسخه صفر (حداقل ۷۰٪)</h2><table id="sc"></table><p><b id="pc"></b></p></section>
+<section><h2>⚠️ ریسک‌ها و راهکار</h2><table id="rk"></table></section>
+<section><h2>🤖 هوش مصنوعی در توسعه و محصول</h2><p contenteditable>کل کدنویسی نسخه‌های V00 تا V02 و این نقشه راه با کمک ایجنت‌های هوش مصنوعی (عامل کدنویس) انجام شده است: تحلیل نیازمندی، نوشتن و بازبینی کد، ساخت نمونه و آزمون نحوی. انسان تصمیم‌گیرنده، تأییدکننده‌ی منطق مالی و مسئول کیفیت نهایی است.</p>
+<table><tr><th>بخش</th><th>ابزار/مدل هوش مصنوعی مورد نیاز</th><th>کاربرد</th></tr>
+<tr><td>توسعه (ایجنت کدنویس)</td><td>مدل زبانی بزرگ با پنجره‌ی متنی بلند (مثلاً مدل‌های رده‌ی GPT/Claude)</td><td>تولید و ویرایش کد، بازبینی</td></tr>
+<tr><td>تحلیل سفارش مشتری</td><td>مدل زبانی + OCR/پردازش تصویر</td><td>خواندن طرح و فاکتور دست‌نویس</td></tr>
+<tr><td>تولید تصویر محصول</td><td>مدل تولید تصویر</td><td>طراحی اولیه‌ی جواهر برای مشتری</td></tr>
+<tr><td>پیش‌بینی و تحلیل</td><td>مدل یادگیری ماشین سری زمانی</td><td>پیش‌بینی قیمت طلا و فروش</td></tr>
+<tr><td>دستیار مشتری و فروش</td><td>چت‌بات فارسی (LLM + بازیابی دانش)</td><td>پاسخ به سوالات و پیشنهاد محصول</td></tr>
+<tr><td>شناسایی ضایعات/عیار</td><td>بینایی ماشین</td><td>کنترل کیفیت تولید</td></tr></table>
+<p class="note">هزینه‌ی ماهانه‌ی API و زیرساخت هوش مصنوعی در بودجه‌ی فازهای ۴ و بعد از آن لحاظ شود.</p></section>
+<section><h2>💵 مدل درآمدی و استفاده از سرمایه</h2><p contenteditable id="rev">اشتراک ماهانه به‌ازای هر شعبه (پایه/حرفه‌ای/سازمانی)، فروش ماژول‌های RFID و باشگاه مشتریان، آموزش و پشتیبانی، نصب و سفارشی‌سازی برای زنجیره‌ها.</p><div class="bars" id="use"></div></section>
+</main>
+<div id="rep"></div>
+<footer>طراحی شده توسط محمدرضا طهرانی</footer>
+<script>
+const $=id=>document.getElementById(id);
+const DEF={ph:[
+{ic:'📐',t:'فاز ۰ — آماده‌سازی و طراحی',s:0,m:1,p:4,f:50,c:'w',b:['نهایی‌سازی نیازمندی‌ها و UX','انتخاب معماری: Tauri/Electron + SQLite','طراحی پایگاه داده یکپارچه']},
+{ic:'🪟',t:'فاز ۱ — نسخه صفر ویندوز (MVP)',s:1,m:4,p:6,f:150,c:'w',b:['حسابداری، انبار، فاکتور، سفارش سفارشی','ورود و دسترسی کاربران، پشتیبان‌گیری','نصب‌کننده MSI و به‌روزرسانی خودکار','آزمون با ۳ طلافروشی پایلوت']},
+{ic:'🤖',t:'فاز ۲ — اندروید',s:5,m:3,p:5,f:100,c:'a',b:['Capacitor/Flutter با همگام‌سازی','اسکن بارکد/RFID با دوربین و NFC','Google Play و اعلان‌ها']},
+{ic:'🍎',t:'فاز ۳ — iOS',s:8,m:2.5,p:4,f:120,c:'i',b:['انتشار روی App Store','هماهنگی با نسخه اندروید','TestFlight و بازبینی اپل']},
+{ic:'🏆',t:'فاز ۴ — ERP کامل صنعت طلا',s:10.5,m:12,p:9,f:400,c:'f',b:['تولید پیشرفته، ضایعات و عیار','POS، چندشعبه‌ای، حسابداری کامل و مالیات','CRM پیشرفته، پورتال مشتری، BI','API و اتصال به درگاه، قیمت لحظه‌ای طلا']}],
+sc:[['حسابداری پایه',1,1],['انبار طلا/سنگ/جواهر',1,1],['فاکتور فروش و خرید',1,1],['سفارش محصول سفارشی',1,1],['تحلیل مالی',1,1],['کاربران و دسترسی',1,1],['باشگاه مشتریان',1,0],['ویترین',1,0],['تولید ساده (۶ مرحله)',1,0],['RFID',0,0],['چندشعبه‌ای',0,0],['POS لمسی',0,0],['همگام‌سازی ابری',0,0],['پیام‌رسانی داخلی',1,0]],
+rk:[['کیفیت داده و حسابداری نادرست','آزمون خودکار و بازبینی حسابدار'],['پذیرش کند توسط کاربران','آموزش، پایلوت و پشتیبانی'],['محدودیت‌های App Store','شروع زود ثبت‌نام و TestFlight'],['نوسان قیمت طلا و ارز','هزینه‌ها با حاشیه ۲۰٪ برآورد شود'],['وابستگی به نیروی کلیدی','مستندسازی و تیم دوم']],
+use:[['توسعه',50],['بازاریابی و فروش',20],['پشتیبانی و زیرساخت',15],['حقوقی و مجوز',5],['ذخیره',10]]};
+let S;try{S=JSON.parse(localStorage.getItem('rm1')||'null')}catch(e){}S=S||JSON.parse(JSON.stringify(DEF));
+const fa=n=>(Math.round(n*10)/10).toLocaleString('fa-IR');
+function draw(){
+ $('road').innerHTML=S.ph.map(p=>`<div class="st"><span class="pin">${p.ic}</span><h3 contenteditable data-k="t">${p.t}</h3><span class="tm">${fa(p.m)} ماه • ماه ${fa(p.s)} تا ${fa(p.s+p.m)}</span><ul contenteditable data-k="b">${p.b.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+ [...$('road').children].forEach((e,i)=>{e.querySelector('h3').oninput=ev=>S.ph[i].t=ev.target.textContent;e.querySelector('ul').oninput=ev=>S.ph[i].b=[...ev.target.querySelectorAll('li')].map(l=>l.textContent)});
+ $('bt').innerHTML='<tr><th>فاز</th><th>شروع (ماه)</th><th>مدت (ماه)</th><th>نفر</th><th>هزینه ثابت (م.ت)</th><th>هزینه فاز (م.ت)</th></tr>'+S.ph.map((p,i)=>`<tr><td>${p.t.split('—')[0]}</td>${['s','m','p','f'].map(k=>`<td><input type="number" step="0.5" value="${p[k]}" data-i="${i}" data-k="${k}"></td>`).join('')}<td id="c${i}"></td></tr>`).join('')+'<tr><th colspan="5">جمع کل</th><th id="tot"></th></tr><tr><th colspan="5">جمع تا ERP نسخه صفر ویندوز</th><th id="t1"></th></tr>';
+ $('bt').oninput=e=>{const i=e.target.dataset.i;if(i!=null){S.ph[i][e.target.dataset.k]=+e.target.value;calc()}};
+ $('sc').innerHTML='<tr><th>قابلیت</th><th>در نسخه صفر</th><th>در ویندوز V0 تکمیل نمونه</th></tr>'+S.sc.map((r,i)=>`<tr><td>${r[0]}</td><td><input type="checkbox" ${r[1]?'checked':''} data-j="${i}" data-q="1"></td><td><input type="checkbox" ${r[2]?'checked':''} data-j="${i}" data-q="2"></td></tr>`).join('');
+ $('sc').onchange=e=>{S.sc[e.target.dataset.j][e.target.dataset.q]=e.target.checked?1:0;calc()};
+ $('rk').innerHTML='<tr><th>ریسک</th><th>راهکار</th></tr>'+S.rk.map(r=>`<tr><td contenteditable>${r[0]}</td><td contenteditable>${r[1]}</td></tr>`).join('');
+ calc()}
+function calc(){const r=+$('rate').value||0;let tot=0,t1=0;
+ S.ph.forEach((p,i)=>{p.cost=p.m*p.p*r+p.f;tot+=p.cost;if(i<2)t1+=p.cost;$('c'+i).textContent=fa(p.cost)});
+ $('tot').textContent=fa(tot)+' م.ت';$('t1').textContent=fa(t1)+' م.ت';
+ const end=Math.max(...S.ph.map(p=>p.s+p.m)),n=Math.ceil(end);
+ $('gt').innerHTML='<tr><th>فاز</th>'+Array.from({length:n},(_,k)=>`<th>${k+1}</th>`).join('')+'</tr>'+S.ph.map(p=>'<tr><td style="text-align:right;white-space:nowrap">'+p.ic+' '+p.t.split('—')[0]+'</td>'+Array.from({length:n},(_,k)=>`<td class="g ${k+1>p.s&&k<p.s+p.m?'on '+p.c:''}"></td>`).join('')+'</tr>').join('');
+ const done=S.sc.filter(x=>x[1]).length,pc=Math.round(done/S.sc.length*100);
+ $('pc').textContent=`پوشش نسخه صفر: ${pc}٪ از قابلیت‌ها `+(pc>=70?'(✔ بالاتر از حداقل ۷۰٪)':'(✘ کمتر از ۷۰٪)');
+ $('kp').innerHTML=`<div><b>${fa(end)} ماه</b>تا ERP کامل</div><div><b>${fa(S.ph[1].s+S.ph[1].m)} ماه</b>تا نسخه صفر ویندوز</div><div><b>${fa(tot)} م.ت</b>بودجه کل</div><div><b>${pc}٪</b>پوشش نسخه صفر</div><div><b>${fa(S.ph.reduce((a,p)=>Math.max(a,p.p),0))} نفر</b>حداکثر تیم</div>`;
+ const mx=Math.max(...S.ph.map(p=>p.cost));
+ $('bars').innerHTML=S.ph.map(p=>`<div><span class="l">${p.ic} ${p.t.split('—')[0]}</span><i style="width:${p.cost/mx*60}%"></i> ${fa(p.cost)}</div>`).join('');
+ $('use').innerHTML=S.use.map(u=>`<div><span class="l" contenteditable>${u[0]}</span><i style="width:${u[1]*1.2}%"></i> ${u[1]}٪</div>`).join('');
+ S.tot=tot;S.t1=t1;S.end=end;S.pc=pc}
+function save(){S.sum=$('sum').innerHTML;localStorage.setItem('rm1',JSON.stringify(S));alert('ذخیره شد')}
+function rst(){if(confirm('بازنشانی؟')){localStorage.removeItem('rm1');location.reload()}}
+function exp(){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['<!DOCTYPE html>'+document.documentElement.outerHTML],{type:'text/html'}));a.download='Jewelry_ERP_Roadmap_edited.html';a.click()}
+function rep(){calc();const d=new Date().toLocaleDateString('fa-IR');
+ $('rep').innerHTML=`<div class="pg"><h1>گزارش سرمایه‌گذاری — Full Jewelry ERP</h1><p>${d} • طراحی شده توسط محمدرضا طهرانی</p><h2>۱. خلاصه اجرایی</h2><p>${$('sum').innerHTML}</p>
+ <h2>۲. فرصت بازار</h2><p>طلافروشان و کارگاه‌ها هنوز بخش بزرگی از حسابداری طلا (وزن، عیار، اجرت، سود) را با اکسل و دفتر انجام می‌دهند. نرم‌افزار تخصصی با تمرکز بر گرم/عیار، RFID و باشگاه مشتریان شکاف روشنی دارد.</p>
+ <h2>۳. شاخص‌های کلیدی</h2><ul><li>زمان تا نسخه صفر ویندوز: ${fa(S.ph[1].s+S.ph[1].m)} ماه</li><li>زمان تا ERP کامل: ${fa(S.end)} ماه</li><li>پوشش قابلیت‌های نسخه صفر: ${S.pc}٪</li><li>بودجه تا نسخه صفر: ${fa(S.t1)} میلیون تومان</li><li>بودجه کل: ${fa(S.tot)} میلیون تومان</li></ul></div>
+ <div class="pg"><h2>۴. نقشه راه</h2>${S.ph.map((p,i)=>`<h3>${p.ic} ${p.t} (${fa(p.m)} ماه، ماه ${fa(p.s)} تا ${fa(p.s+p.m)}، هزینه ${fa(p.cost)} م.ت)</h3><ul>${p.b.map(x=>`<li>${x}</li>`).join('')}</ul>`).join('')}
+ <h2>۵. دامنه نسخه صفر</h2><p>${S.sc.filter(x=>x[1]).map(x=>x[0]).join('، ')}.</p><p>در فازهای بعد: ${S.sc.filter(x=>!x[1]).map(x=>x[0]).join('، ')||'—'}.</p></div>
+ <div class="pg"><h2>۶. بودجه</h2><table><tr><th>فاز</th><th>مدت</th><th>نفر</th><th>هزینه (م.ت)</th></tr>${S.ph.map(p=>`<tr><td>${p.t}</td><td>${fa(p.m)}</td><td>${fa(p.p)}</td><td>${fa(p.cost)}</td></tr>`).join('')}<tr><th colspan="3">جمع</th><th>${fa(S.tot)}</th></tr></table>
+ <h2>۷. استفاده از سرمایه</h2><ul>${S.use.map(u=>`<li>${u[0]}: ${u[1]}٪</li>`).join('')}</ul><h2>۸. مدل درآمدی</h2><p>${$('rev').innerHTML}</p>
+ <h2>۹. ریسک‌ها</h2><table><tr><th>ریسک</th><th>راهکار</th></tr>${S.rk.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join('')}</table>
+ <h2>۱۰. استفاده از هوش مصنوعی</h2><p>این پروژه با ایجنت‌های هوش مصنوعی کدنویسی شده است: تحلیل نیازمندی، تولید کد، بازبینی و آزمون نحوی توسط ایجنت انجام شد و انسان محصول، منطق مالی و تأیید نهایی را مدیریت می‌کند. این روش زمان توسعه را کاهش می‌دهد، اما نیازمند بازبینی انسانی و آزمون واقعی روی مرورگر و دستگاه است.</p>
+ <p>ابزارهای هوش مصنوعی مورد نیاز: مدل زبانی بزرگ برای کدنویسی و دستیار، مدل تصویر برای طراحی، OCR برای فاکتور و طرح، مدل پیش‌بینی برای قیمت طلا، و چت‌بات فارسی برای مشتری. هزینه‌ی API ماهانه در بودجه‌ی فازهای بعدی لحاظ شده است.</p>
+ <h2>۱۱. جمع‌بندی</h2><p>با سرمایه‌گذاری ${fa(S.t1)} میلیون تومان، نسخه صفر ویندوز در ${fa(S.ph[1].s+S.ph[1].m)} ماه عرضه می‌شود و با ادامه مسیر، ERP کامل صنعت طلا در ${fa(S.end)} ماه محقق می‌گردد.</p></div>`;
+ setTimeout(()=>print(),200)}
+if(S.sum)$('sum').innerHTML=S.sum;draw();
+</script></body></html>
